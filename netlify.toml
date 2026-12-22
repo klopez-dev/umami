@@ -1,3 +1,14 @@
+# Prismori Lab: deploy only the selected production branch. No credentials in Git.
+[build]
+command = "pnpm build"
+publish = ".next"
+
+[context.deploy-preview]
+ignore = "exit 0"
+
+[context.branch-deploy]
+ignore = "exit 0"
+
 [functions]
 included_files = ["node_modules/.geo/**"]
 
