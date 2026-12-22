@@ -1,6 +1,7 @@
 {
   "name": "umami",
   "version": "3.5.1",
+  "packageManager": "pnpm@12.3.4",
   "description": "An open-source web and product analytics platform.",
   "author": "Umami Software, Inc. <hello@umami.is>",
   "license": "MIT",
