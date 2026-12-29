@@ -35,9 +35,8 @@ export default async function ({ children }) {
   return (
     <html lang="en" className={`${inter.className} ${inter.variable}`}>
       <head>
-        <link rel="icon" type="image/png" sizes="64x64" href="/stats-icon-64-v1.png" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/stats-icon-180-v1.png" />
-        <link rel="icon" type="image/png" sizes="64x64" href="/stats-icon-64-v1.png" />
+        <link rel="icon" type="image/png" sizes="64x64" href="https://apps.prismorilab.fr/stats/icon-64.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="https://apps.prismorilab.fr/stats/icon-180.png" />
         <link rel="manifest" href="/stats-v1.webmanifest" crossOrigin="use-credentials" />
         <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
         <meta name="apple-mobile-web-app-title" content="Prismori Stats" />
